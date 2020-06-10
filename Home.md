@@ -27,7 +27,7 @@ Kernel Profiler expects a configuration file (**kernelprofiler.json**) in a cert
 
 - "**description**": "**_A short description (in one line) about your kernel_**". Please note that the "**description**" string will be also displayed in the app along with the main title.
 
-- "**default**": "**_The exact name of the default profile including "_.sh_" extension_**".
+- "**default**": "**_The exact name of the default profile including ".sh" extension_**". Please note that the "**default**" profile will be executed on boot on a supported device.
 
 - "**developer**": "_**The identity (name, pet name or anything similar) of the developer**_". Please note that the "developer" string will be displayed in the bottom part of the app along with a "©" symbol.
 
